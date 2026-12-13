@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Student Profile</title>
+</head>
+    <body>
+        <header id="top">
+            <h1>Sunnima Budhathoki</h1>
+            <p>A Computer Engineering student who enjoys web application.</p>
+
+        </header>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <main>
+            <section id="about">
+                <h2> About Me</h2>
+                <img src="image.jpeg" alt="My profile photo" width="150">
+                <p>
+                     Hello! I am a computer engineering student.
+                I enjoy learning programming, exploring new technologies
+                and developing my problem-solving skills.
+                I am interested in machine learning and artificial intelligence.
+                </p>
+
+                <p>
+                    Visit <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">
+                        W3schools                    </a>
+                        to learn about HTML
+                </p>
+
+
+
+            </section>
+        
+                <section id="education">
+                    <h2>Education</h2>
+                    <table border="1">
+                        <thead>
+                        <tr>
+                            <th>Level</th>
+                            <th>Institutuon</th>
+                            <th>Year</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Bachelors In Engineering</td>
+                                <td>Advanced College Of Engineering</td>
+                                <td>2024-present</td>
+                            </tr>
+                            <tr>
+                                <td>+2 Science</td>
+                                <td>Gyanodaya Secondary School</td>
+                                <td>2022-24</td>
+                            </tr>
+                            <tr>
+                                <td>SEE</td>
+                                <td>Ganga Secondary School</td>
+                                <td>2022</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+                <section id="interests">
+                    <h2>Interests and Goals</h2>
+                    <h3>My Hobbies</h3>
+                    <ul>
+                        <li> Cooking</li>
+                        <li>Watching Thriller Movies</li>
+                        <li>Reading Books</li>
+                        <li>Dance</li>
+                    </ul>
+                    <h3>My Goals This semester</h3>
+                    <ol>
+                        <li>Develop practical knowledge and technical skills</li>
+                        <li>Maintain academic discipline</li>
+                        <li>Gain a deeper understanding</li>
+                    </ol>
+
+                </section>
+                <section id="contact">
+                    <h2>Contact Me</h2>
+                    <form method="post">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" required>
+                        <br><br>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <br><br>
+                        <label for="phone">Phone(10 digits):</label>
+                        <input type="tel" id="phone" name="phone"
+                        pattern="[0-9]{10}" maxlength="10"
+                        title="Enter exactly ten digits"required>
+                        <br><br>
+                        <fieldset>
+                            <legend>Gender</legend>
+                            <input type="radio" id="male" name="gender" value="male">
+                            <label for="male">male</label>
+                             <input type="radio" id="female" name="gender" value="female">
+                            <label for="female">female</label>
+                             <input type="radio" id="other" name="gender" value="other">
+                            <label for="other">other</label>
+                        </fieldset>
+                        
+                        <br>
+                        <label for="program">Program:</label>
+                        <select id="program" name ="program" required>
+                            <option value="">--Select--</option>
+                            <option value="Computer Engineering">Computer Engineering</option>
+                             <option value="Software Engineering">Software Engineering</option>
+                              <option value="IT">IT</option>
+
+
+                        </select>
+                        <br><br>
+                    <fieldset>
+                        <legend>Interests</legend>
+                         <input type="checkbox" id="web" name="interests" value="Web Development">
+                            <label for="web">Web Development</label>
+
+                            <input type="checkbox" id="ai" name="interests" value="AI">
+                            <label for="ai">AI</label>
+                        <input type="checkbox" id="network" name="interests" value="Networks">
+                            <label for="network">Networks</label>
+                    </fieldset>
+                    <br>
+
+                    <label for="message">Message</label>
+                    <br>
+                    <textarea id="message" name="message" rows="5" cols="30"></textarea>
+
+                    <br><br>
+                    <button type="submit">Send</button>  
+
+                    </form>
+                </section>
+            
+
+
+        </main>
+        <footer>
+            <p>&copy; 2026 Sunnima</p>
+            <a href="#top">Back to top</a>
+        </footer>
+
+
+
+    </body>
+</html>
+
+
